@@ -26,9 +26,9 @@ button,a { font:inherit; color:inherit; } button { cursor:pointer; }
 .intro h1 span { color:var(--muted); }
 .intro>p { color:var(--muted); font-size:14px; }
 .card-wrap { width:min(100%,438px); perspective:1400px; justify-self:center; z-index:2; animation:rise .9s .16s both var(--ease); }
-.profile-card { position:relative; width:100%; min-height:490px; transform-style:preserve-3d; transition:transform .8s var(--ease); }
+.profile-card { position:relative; display:grid; grid-template-areas:"face"; width:100%; min-height:490px; transform-style:preserve-3d; transition:transform .8s var(--ease); }
 .profile-card.is-flipped { transform:rotateY(180deg); }
-.card-face { position:absolute; inset:0; min-height:490px; display:flex; flex-direction:column; padding:30px 32px 28px; border:1px solid var(--line); border-radius:20px; background:linear-gradient(135deg,var(--glass-highlight),transparent 45%),var(--glass); backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px); box-shadow:0 28px 80px var(--shadow),inset 0 1px 0 var(--glass-highlight); backface-visibility:hidden; -webkit-backface-visibility:hidden; transition:background .55s,border-color .55s,box-shadow .55s; }
+.card-face { position:relative; inset:auto; grid-area:face; min-height:490px; display:flex; flex-direction:column; padding:30px 32px 28px; border:1px solid var(--line); border-radius:20px; background:linear-gradient(135deg,var(--glass-highlight),transparent 45%),var(--glass); backdrop-filter:blur(24px); -webkit-backdrop-filter:blur(24px); box-shadow:0 28px 80px var(--shadow),inset 0 1px 0 var(--glass-highlight); backface-visibility:hidden; -webkit-backface-visibility:hidden; transition:background .55s,border-color .55s,box-shadow .55s; }
 .card-back { transform:rotateY(180deg); }
 .card-topline { display:flex; align-items:center; justify-content:space-between; gap:10px; }
 .card-index { color:var(--muted); font-size:8px; }
